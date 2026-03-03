@@ -10,7 +10,7 @@ def main():
         if command == "exit":
             break
         
-        print(f"{command}: command not found\n")
+        sys.stdout.write(f"{command}: command not found\n")
         
         pass
     
