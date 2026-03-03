@@ -13,7 +13,7 @@ def main():
         
         if(command.startswith("type ")):
             if(command[5:] == "echo" or command[5:] == "exit" or command[5:] == "type"):
-                sys.stdout.write(f"{command[5:]} is a shell built-in\n")
+                sys.stdout.write(f"{command[5:]} is a shell builtin\n")
             else:   
                 sys.stdout.write(f"{command[5:]}: not found\n")
         
@@ -24,7 +24,7 @@ def main():
         
             else:
                 sys.stdout.write(f"{command}: command not found\n")
-            
+
         pass
     
 
